@@ -90,7 +90,6 @@ class _BmiUiState extends State<BmiUi> {
                   child: Text(
                     'คำนวณ BMI',
                     style: TextStyle(
-
                       color: Colors.white,
                     ),
                   ),
